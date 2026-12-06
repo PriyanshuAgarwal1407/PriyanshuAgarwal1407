@@ -78,12 +78,12 @@ Progress is tracked on [LeetCode](https://leetcode.com/u/CoderPriyanshuAgarwal/)
 <!-- REPO-LIST:START -->
 | Repository | Primary Language | Description | Last Pushed |
 | :--- | :--- | :--- | :--- |
-| **[tack](https://github.com/PriyanshuAgarwal1407/tack)** | `C#` | Desktop pinboard for Windows — capture, paste, keep. | Dec 05, 2026 |
 | **[Flick](https://github.com/PriyanshuAgarwal1407/Flick)** | `Rust` | A Rust video player with a monochrome GPUI interface and libmpv playback. | Dec 05, 2026 |
 | **[inkwell](https://github.com/PriyanshuAgarwal1407/inkwell)** | `JavaScript` | Final Internship Project - Full-Stack MERN Blog Application | Dec 03, 2026 |
 | **[DSA_Questions](https://github.com/PriyanshuAgarwal1407/DSA_Questions)** | `Java` | — | Nov 11, 2026 |
 | **[LeetcodeQuestion](https://github.com/PriyanshuAgarwal1407/LeetcodeQuestion)** | `Java` | Java solutions to LeetCode problems with clean code and optimized approaches for interview preparation. | Oct 26, 2026 |
 | **[Java](https://github.com/PriyanshuAgarwal1407/Java)** | `Java` | Complete Java learning journey from fundamentals and Object-Oriented Programming (OOP) to Data Structures, Algorithms, and practical problem solving. | Oct 22, 2026 |
+| **[GitGithubLearn](https://github.com/PriyanshuAgarwal1407/GitGithubLearn)** | `CSS` | Learning Git and Github | Aug 29, 2026 |
 <!-- REPO-LIST:END -->
 
 ---
